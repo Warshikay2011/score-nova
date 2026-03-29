@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SCORE NOVA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+            background: linear-gradient(135deg, #000428, #004e92);
+            color: white;
+        }
+
+        #intro {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #intro h1 {
+            font-size: 80px;
+            letter-spacing: 8px;
+            color: #00eaff;
+            text-shadow: 0 0 20px #00eaff;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .desc {
+            width: 70%;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .start-btn {
+            margin-top: 20px;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 30px;
+            background: #00eaff;
+            color: black;
+            cursor: pointer;
+        }
+
+        #main {
+            display: none;
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 45px;
+            color: #00eaff;
+        }
+
+        .credit {
+            opacity: 0.7;
+        }
+
+        .menu button {
+            padding: 10px;
+            margin: 5px;
+            border-radius: 20px;
+            border: none;
+            background: #00eaff;
+            cursor: pointer;
+        }
+
+        .box {
+            display: none;
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            margin: 20px auto;
+            width: 340px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 5px;
+            width: 80%;
+        }
+
+        #reviewList {
+            max-height: 200px;
+            overflow-y: auto;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="intro">
+    <h1>SCORE NOVA</h1>
+    <h3>By WARSHIKAY KUMAR JHA</h3>
+
+    <p class="desc">
+        Welcome to <b>Score Nova</b> — a powerful smart platform designed to make
+        mathematics simple, fast, and engaging.
+
+        Solve calculations, practice advanced problems from algebra, polynomials,
+        and real class-level mathematics (Class 7–12).
+
+        ⭐ Users can also share their reviews and ratings — helping others discover
+        how useful Score Nova is while continuously improving the experience.
+
+        🚀 Start now and become smarter every day!
+    </p>
+
+    <button class="start-btn" onclick="startApp()">ENTER</button>
+</div>
+
+<div id="main">
+
+    <div class="title">SCORE NOVA</div>
+    <div class="credit">By WARSHIKAY KUMAR JHA</div>
